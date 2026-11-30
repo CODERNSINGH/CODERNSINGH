@@ -128,11 +128,11 @@ Detects and classifies industrial fires and persistent heat sources from **NASA 
 <!--RECENT:START-->
 | repo | what | lang | pushed |
 |:--|:--|:--|:--|
-| [**pocket-terminal-AD**](https://github.com/CODERNSINGH/pocket-terminal-AD) | This is application Development Project | `JavaScript` | 4 days ago |
-| [**turbo-chat**](https://github.com/CODERNSINGH/turbo-chat) | Forktrix-Chat: real-time chat rooms in your terminal over Socket.io, runs with npx | `JavaScript` | 6 days ago |
-| [**nstbuddy-sage-AD**](https://github.com/CODERNSINGH/nstbuddy-sage-AD) | This is my another Repo for for AD | `JavaScript` | 7 days ago |
-| [**nstbuddy-Sage**](https://github.com/CODERNSINGH/nstbuddy-Sage) | macOS app for nstbuddy, the go-to helper for NST questions | `JavaScript` | 7 days ago |
-| [**go**](https://github.com/CODERNSINGH/go) | Learning Golang | `—` | 13 days ago |
+| [**pocket-terminal-AD**](https://github.com/CODERNSINGH/pocket-terminal-AD) | This is application Development Project | `JavaScript` | 5 days ago |
+| [**turbo-chat**](https://github.com/CODERNSINGH/turbo-chat) | Forktrix-Chat: real-time chat rooms in your terminal over Socket.io, runs with npx | `JavaScript` | 7 days ago |
+| [**nstbuddy-sage-AD**](https://github.com/CODERNSINGH/nstbuddy-sage-AD) | This is my another Repo for for AD | `JavaScript` | 8 days ago |
+| [**nstbuddy-Sage**](https://github.com/CODERNSINGH/nstbuddy-Sage) | macOS app for nstbuddy, the go-to helper for NST questions | `JavaScript` | 8 days ago |
+| [**go**](https://github.com/CODERNSINGH/go) | Learning Golang | `—` | 2 weeks ago |
 | [**codix**](https://github.com/CODERNSINGH/codix) | Learn coding and maths by answering simple questions | `—` | 3 weeks ago |
 <!--RECENT:END-->
 
@@ -223,7 +223,7 @@ timeline
     "public_repos": 124,
     "contributions_last_12mo": 984,
     "pull_requests_merged": 112,
-    "current_streak_days": 1,
+    "current_streak_days": 0,
     "longest_streak_days": 16,
     "followers": 8
   },
@@ -232,7 +232,7 @@ timeline
     "open-source bugs",
     "pairing on an issue"
   ],
-  "updated_at": "2026-11-29"
+  "updated_at": "2026-11-30"
 }
 ```
 <!--CARD:END-->
