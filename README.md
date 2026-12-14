@@ -128,11 +128,11 @@ Detects and classifies industrial fires and persistent heat sources from **NASA 
 <!--RECENT:START-->
 | repo | what | lang | pushed |
 |:--|:--|:--|:--|
-| [**Traffic-flow**](https://github.com/CODERNSINGH/Traffic-flow) | Narendra Singh School ML and DL Project | `Jupyter Notebook` | 6 days ago |
-| [**AI-Jobs-Automation**](https://github.com/CODERNSINGH/AI-Jobs-Automation) | An Platform to Auto Apply to Jobs | `—` | 6 days ago |
-| [**end-sem-v**](https://github.com/CODERNSINGH/end-sem-v) | End Semester Prepration Link Notes and Everything | `—` | 13 days ago |
+| [**Traffic-flow**](https://github.com/CODERNSINGH/Traffic-flow) | Narendra Singh School ML and DL Project | `Jupyter Notebook` | 7 days ago |
+| [**AI-Jobs-Automation**](https://github.com/CODERNSINGH/AI-Jobs-Automation) | An Platform to Auto Apply to Jobs | `—` | 7 days ago |
+| [**end-sem-v**](https://github.com/CODERNSINGH/end-sem-v) | End Semester Prepration Link Notes and Everything | `—` | 2 weeks ago |
 | [**pocket-terminal-AD**](https://github.com/CODERNSINGH/pocket-terminal-AD) | This is application Development Project | `JavaScript` | 2 weeks ago |
-| [**turbo-chat**](https://github.com/CODERNSINGH/turbo-chat) | Forktrix-Chat: real-time chat rooms in your terminal over Socket.io, runs with npx | `JavaScript` | 2 weeks ago |
+| [**turbo-chat**](https://github.com/CODERNSINGH/turbo-chat) | Forktrix-Chat: real-time chat rooms in your terminal over Socket.io, runs with npx | `JavaScript` | 3 weeks ago |
 | [**nstbuddy-sage-AD**](https://github.com/CODERNSINGH/nstbuddy-sage-AD) | This is my another Repo for for AD | `JavaScript` | 3 weeks ago |
 <!--RECENT:END-->
 
@@ -233,7 +233,7 @@ timeline
     "open-source bugs",
     "pairing on an issue"
   ],
-  "updated_at": "2026-12-13"
+  "updated_at": "2026-12-14"
 }
 ```
 <!--CARD:END-->
