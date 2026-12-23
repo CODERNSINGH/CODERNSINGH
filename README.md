@@ -131,7 +131,7 @@ Detects and classifies industrial fires and persistent heat sources from **NASA 
 | [**Traffic-flow**](https://github.com/CODERNSINGH/Traffic-flow) | Narendra Singh School ML and DL Project | `Jupyter Notebook` | 2 weeks ago |
 | [**AI-Jobs-Automation**](https://github.com/CODERNSINGH/AI-Jobs-Automation) | An Platform to Auto Apply to Jobs | `—` | 2 weeks ago |
 | [**end-sem-v**](https://github.com/CODERNSINGH/end-sem-v) | End Semester Prepration Link Notes and Everything | `—` | 3 weeks ago |
-| [**pocket-terminal-AD**](https://github.com/CODERNSINGH/pocket-terminal-AD) | This is application Development Project | `JavaScript` | 3 weeks ago |
+| [**pocket-terminal-AD**](https://github.com/CODERNSINGH/pocket-terminal-AD) | This is application Development Project | `JavaScript` | 4 weeks ago |
 | [**turbo-chat**](https://github.com/CODERNSINGH/turbo-chat) | Forktrix-Chat: real-time chat rooms in your terminal over Socket.io, runs with npx | `JavaScript` | 4 weeks ago |
 | [**nstbuddy-sage-AD**](https://github.com/CODERNSINGH/nstbuddy-sage-AD) | This is my another Repo for for AD | `JavaScript` | 4 weeks ago |
 <!--RECENT:END-->
@@ -234,7 +234,7 @@ timeline
     "open-source bugs",
     "pairing on an issue"
   ],
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-23"
 }
 ```
 <!--CARD:END-->
